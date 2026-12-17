@@ -84,7 +84,7 @@
   --overlay-guide-line: rgba(229, 65, 26, 0.34);
   --light-ray-bright: rgba(243, 239, 230, 0.05);
   --light-ray-shadow: rgba(0, 0, 0, 0.36);
-  --portrait-bg: radial-gradient(circle at 50% 32%, #3B3934 0%, #242320 100%);
+  --portrait-bg: radial-gradient(circle at 50% 34%, #F2EDE2 0%, #E4DDD0 100%);
 }
 
 *,
@@ -1006,6 +1006,13 @@ button {
   border: 1px solid var(--rule-strong);
   background: var(--portrait-bg);
   overflow: hidden;
+}
+
+.monograph-portrait-frame .crosshair--tl::before,
+.monograph-portrait-frame .crosshair--tl::after,
+.monograph-portrait-frame .crosshair--tr::before,
+.monograph-portrait-frame .crosshair--tr::after {
+  background: rgba(22, 22, 21, 0.42);
 }
 
 .monograph-portrait-frame .crosshair--bl::before,
